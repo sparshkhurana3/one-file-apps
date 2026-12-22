@@ -1,8 +1,8 @@
-# Stack & Scale
+# Viva
 
 A study plan and tracker for NeetCode 250 and system design, in a single HTML file. No server, no sign-up.
 
-![Stack & Scale](previews/banner.png)
+![Viva](previews/banner.png)
 
 ## Features
 
