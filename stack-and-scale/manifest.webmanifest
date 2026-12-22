@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "Stack and Scale",
-  "short_name": "Stack&Scale",
+  "name": "Viva",
+  "short_name": "Viva",
   "description": "A study plan and tracker for NeetCode 250 and system design.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#fbf3df",
-  "theme_color": "#fbf3df",
+  "background_color": "#1f1d1a",
+  "theme_color": "#1f1d1a",
   "icons": [
     {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
     {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
